@@ -1,0 +1,7 @@
+{
+  "name": "InstaFood Map",
+  "description": "Discover trending restaurants nearby by analyzing Instagram-style hashtags and Google Maps data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

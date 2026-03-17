@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-rose-100 selection:text-rose-900;
+  }
+}
+
+.gm-style-iw {
+  @apply !rounded-2xl !p-0 !shadow-xl !border-none;
+}
+
+.gm-style-iw-d {
+  @apply !overflow-hidden !p-0;
+}
+
+.gm-ui-hover-effect {
+  @apply !top-2 !right-2 !bg-white/80 !backdrop-blur-sm !rounded-full !w-6 !h-6 !flex !items-center !justify-center;
+}
